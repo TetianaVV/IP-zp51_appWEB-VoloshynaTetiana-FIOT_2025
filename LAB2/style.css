@@ -1,0 +1,41 @@
+body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 900px; margin: auto; }
+header, footer { color:blueviolet; background: #f2e8f4; padding: 15px; margin-bottom: 20px; border-radius: 10px; }
+nav a { margin-right: 15px; font-family: Arial, sans-serif; color:blueviolet;}
+img { width: 200px; border-radius: 10px; }
+table, th, td { border: 1px solid #888; border-collapse: collapse; padding: 8px; }
+form { margin-top: 20px; padding: 15px; border: 1px solid #aaa; border-radius: 10px; }
+h1, h2, h3 {color:blueviolet;}
+
+/* Селектор тегу */
+body { font-family: sans-serif; background-color: #f4f4f4; }
+/* Селектор класу */
+.doll-card { border-radius: 10px; border: 2px solid pink; }
+/* Селектор ID */
+#main-title { color: purple; text-align: center; }
+/* Сусідній селектор (заголовок одразу після картинки) */
+img + h3 { margin-top: 20px; }
+/* 1. Селектор ідентифікатора (ID) */
+#order-button {
+    background-color: blueviolet;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* 2. Селектор класу */
+.doll-image {
+    transition: transform 0.3s; /* Ефект при наведенні */
+    border: 3px solid #f2e8f4;
+}
+
+.doll-image:hover {
+    transform: scale(1.05); /* Збільшення при наведенні */
+}
+
+/* 3. Дочірній селектор (стилізуємо li тільки всередині ul) */
+ul > li {
+    list-style-type: square;
+    color: #555;
+}
